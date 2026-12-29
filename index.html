@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guy Zangi — Unity Game Developer</title>
+    <meta name="description" content="Portfolio of Guy Zangi, a Unity & C# game developer: VR escape room, VR arcade collection and an AR basketball game." />
+    <meta name="theme-color" content="#07070d" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307070d'/%3E%3Cpath d='M18 26h8v-8h12v8h8v12h-8v8H26v-8h-8z' fill='%23ff4d6d'/%3E%3C/svg%3E" />
+    <script type="module" crossorigin src="./assets/index-DQ5Lalu0.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CcPMwYim.css">
+  </head>
+  <body>
+    <a class="skip" href="#projects">Skip to projects</a>
+
+    <header class="nav" id="nav">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name" data-name></span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="btn btn-small btn-primary nav-cv" data-cv>Resume</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="heroTitle">
+        <canvas id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="hero-inner">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-availability></span></p>
+          <h1 id="heroTitle">
+            <span class="hello">Hi, I'm</span>
+            <span class="big-name" data-fullname></span>
+          </h1>
+          <p class="role-line">
+            <span class="role-static" data-role></span>
+            <span class="role-sep" aria-hidden="true">/</span>
+            <span class="role-rotate" id="roleRotate" aria-live="polite"></span><span class="caret" aria-hidden="true"></span>
+          </p>
+          <p class="tagline" data-tagline></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
+              See my games
+            </a>
+            <button class="btn btn-ghost" data-cv>Download CV</button>
+            <button class="btn btn-ghost btn-game" data-game>
+              <span class="pixel-pad" aria-hidden="true"></span>
+              Play a mini-game
+            </button>
+          </div>
+          <ul class="stats" id="stats"></ul>
+        </div>
+        <a class="scroll-hint" href="#projects" aria-label="Scroll to projects"><span></span></a>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projectsTitle">
+        <div class="section-head reveal">
+          <p class="kicker">01 — Portfolio</p>
+          <h2 id="projectsTitle">Selected projects</h2>
+          <p class="lead">VR and AR games I've built in Unity and C#. Click a project for its video, screenshots and what I built.</p>
+        </div>
+        <div class="filters reveal" id="filters" role="tablist" aria-label="Filter projects"></div>
+        <div class="grid" id="projectGrid"></div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="aboutTitle">
+        <div class="about-wrap">
+          <div class="about-art reveal" aria-hidden="true">
+            <canvas id="avatarCanvas" width="360" height="360"></canvas>
+            <div class="about-badge"><strong data-firstname></strong><span data-location></span></div>
+          </div>
+          <div class="about-text reveal">
+            <p class="kicker">02 — About</p>
+            <h2 id="aboutTitle">Code that turns into <em>play</em></h2>
+            <div id="aboutBody"></div>
+            <ul class="strengths" id="strengths"></ul>
+            <div class="about-actions">
+              <a class="btn btn-primary" href="#contact">Let's talk</a>
+              <button class="btn btn-ghost" data-cv>Download CV</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skillsTitle">
+        <div class="section-head reveal">
+          <p class="kicker">03 — Toolkit</p>
+          <h2 id="skillsTitle">Skills</h2>
+        </div>
+        <div class="skills" id="skillsGrid"></div>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="expTitle">
+        <div class="section-head reveal">
+          <p class="kicker">04 — Journey</p>
+          <h2 id="expTitle">Experience &amp; education</h2>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contactTitle">
+        <div class="contact-card reveal">
+          <p class="kicker">05 — Contact</p>
+          <h2 id="contactTitle">Ready for the next level</h2>
+          <p class="lead">I'm looking for a game development role where I can build great gameplay with a great team. Let's talk.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary btn-large" id="mailBtn" href="#">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3 7 9 6 9-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+              <span id="mailText"></span>
+            </a>
+            <button class="btn btn-ghost btn-large" id="copyBtn">Copy email</button>
+          </div>
+          <ul class="socials" id="socials"></ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> <span data-fullname></span> · Built with care, one frame at a time.</p>
+    </footer>
+
+    <dialog class="modal" id="projectModal" aria-labelledby="modalTitle">
+      <div class="modal-inner">
+        <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+        <div class="modal-media" id="modalMedia"></div>
+        <p class="modal-caption" id="modalCaption"></p>
+        <div class="gallery" id="modalGallery"></div>
+        <div class="modal-body">
+          <p class="modal-meta" id="modalMeta"></p>
+          <h3 id="modalTitle"></h3>
+          <p class="modal-desc" id="modalDesc"></p>
+          <dl class="facts" id="modalFacts"></dl>
+          <h4>What I did</h4>
+          <ul class="highlights" id="modalHighlights"></ul>
+          <div class="tags" id="modalTags"></div>
+          <div class="modal-links" id="modalLinks"></div>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="modal game-modal" id="gameModal" aria-labelledby="gameTitle">
+      <div class="game-inner">
+        <button class="modal-close" id="gameClose" aria-label="Close game">×</button>
+        <div class="game-head">
+          <h3 id="gameTitle">Pixel Dash</h3>
+          <p>A quick runner to play while you're here. <kbd>Space</kbd> / <kbd>↑</kbd> / tap to jump — hold for a higher jump.</p>
+        </div>
+        <div class="game-stage">
+          <canvas id="gameCanvas" tabindex="0" width="880" height="300" aria-label="Mini-game: jump over the obstacles"></canvas>
+        </div>
+        <div class="game-hud"><span>Score <strong id="gameScore">0</strong></span><span>Best <strong id="gameBest">0</strong></span></div>
+      </div>
+    </dialog>
+
+    <!-- One-page résumé used for printing / saving as PDF -->
+    <article class="print-cv" id="printCv" aria-hidden="true"></article>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  </body>
+</html>
